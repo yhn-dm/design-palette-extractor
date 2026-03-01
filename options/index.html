@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Palette management — Design Palette Extractor</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-inner">
+      <h1>Design Palette Extractor</h1>
+      <p class="header-subtitle">Manage saved palettes</p>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="toolbar">
+      <div class="toolbar-stats" id="stats">
+        <span id="paletteCount" class="count">0</span> palette(s) saved
+      </div>
+      <button type="button" id="btnDeleteAll" class="btn btn-danger btn-sm hidden">Delete all</button>
+    </div>
+
+    <div id="paletteList" class="palette-list"></div>
+
+    <div id="emptyState" class="empty-state hidden">
+      <div class="empty-icon" aria-hidden="true">🎨</div>
+      <h2>No saved palette</h2>
+      <p>Palettes you save from the popup (Extract palette then Save palette, or with auto-save) will appear here.</p>
+      <p class="empty-tip">Open the’extension on a web page and click "Extract palette" to get started.</p>
+    </div>
+  </main>
+
+  <div id="toast" class="toast hidden" aria-live="polite"></div>
+
+  <script src="../shared/constants.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

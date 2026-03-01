@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Design Palette Extractor",
+  "version": "0.1.0",
+  "description": "Extract colors from a page and keep them in memory for viewing and copying.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_title": "Extract palette"
+  },
+  "options_ui": {
+    "page": "options/index.html"
+  }
+}
